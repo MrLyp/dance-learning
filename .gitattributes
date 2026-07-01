@@ -1,0 +1,6 @@
+data/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+data/**/*.wav filter=lfs diff=lfs merge=lfs -text
+data/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+data/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+data/**/*.png filter=lfs diff=lfs merge=lfs -text
+data/**/*.task filter=lfs diff=lfs merge=lfs -text

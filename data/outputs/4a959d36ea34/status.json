@@ -1,0 +1,7 @@
+{
+  "job_id": "4a959d36ea34",
+  "status": "failed",
+  "progress": 1.0,
+  "message": "LLM response item count mismatch: expected 8, got 7",
+  "updated_at": 1782318614.854784
+}
